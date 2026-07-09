@@ -1,0 +1,11 @@
+.env
+backend/.env
+backend/.env.*
+backend/qdrant_storage/.lock
+backend/qdrant_storage/**/*.lock
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+node_modules/
+dist/
+build/
